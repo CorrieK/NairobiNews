@@ -7,7 +7,7 @@ permissions:
   - object: /var/repo/nairobinews/
     pattern: "**"
     owner: root
-    group: taifa
+    group: nairobinews
     mode: 775
 hooks:
   BeforeInstall:
