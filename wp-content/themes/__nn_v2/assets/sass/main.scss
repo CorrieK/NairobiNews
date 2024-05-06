@@ -1,0 +1,29 @@
+//all site patials appear here in the _main partial
+
+//reset and fonts
+@import "partials/base";
+@import "partials/fonts";
+
+//colors and mixins
+@import "partials/colors";
+@import "partials/mixins";
+
+//partials
+@import "partials/grid";
+@import "partials/top";
+@import "partials/menus";
+@import "partials/trending";
+@import "partials/featured";
+@import "partials/pane";
+@import "partials/pages";
+@import "partials/story";
+@import "partials/forms";
+@import "partials/pagination";
+@import "partials/ads";
+@import "partials/error";
+@import "partials/footer";
+
+
+//vendor
+@import "partials/owlslider";
+@import "partials/vendor";

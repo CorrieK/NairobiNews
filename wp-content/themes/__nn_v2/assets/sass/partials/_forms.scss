@@ -1,0 +1,39 @@
+//search forms\
+
+.nav-right{
+    .search-form{
+        position: absolute;
+        bottom: -57px;
+        z-index: 500;
+        background: $white;
+        display: none;
+        -webkit-box-shadow: 0 5px 5px 0 rgba(0, 0, 0, .1);
+        box-shadow: 0 5px 5px 0 rgba(0, 0, 0, .12);
+        .form-container{
+            position: relative;
+            padding: 10px;
+            margin: 0;
+            max-width: 300px;
+            width: 300px;
+        }
+        .input-text{
+            background: $white;
+            padding: 10px;
+            width: 100%;
+            outline: none;
+            border: 1px solid #ccc;
+        }
+        .search-submit{
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            border: none;
+            color: $black !important;
+            background: transparent !important;
+            font: normal normal normal 14px/1 FontAwesome;
+            &:before {
+                content: "\f002";
+            }
+        }
+    }
+}

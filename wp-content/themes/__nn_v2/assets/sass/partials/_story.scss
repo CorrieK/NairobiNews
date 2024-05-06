@@ -1,0 +1,126 @@
+.story-wrapper{
+    .story-title{
+        text-align: center;
+        margin: 0 auto 20px;
+        max-width: 90%;
+        h1{
+            font-size: 40px;
+            margin-bottom: 10px;
+            line-height: 1.1;
+        }
+        p{
+            font-size: 20px;
+        }
+        .timeStamp{
+            margin-top: 15px;
+            color: #ec1846;
+            font-weight: 700;
+            font-size: 14px;
+        }
+    }
+}
+.story-content{
+    .story-list__item{
+        padding: 10px 0;
+        border-bottom: 1px dotted #e0e0e0;
+        .item-time{
+            a{
+                color: #ec1846;
+                font-weight: 700;
+                font-size: 13px;
+                &:before{
+                    margin-right: 5px;
+                    content: '';
+                    width: 6px;
+                    height: 6px;
+                    background: #ec1846;
+                    position: relative;
+                    left: 0;
+                    top: -1px;
+                    display: inline-block;
+                    border-radius: 100%;
+                }
+            }
+        }
+        .item-publ{
+            font-size: 15px;
+            font-weight: 600;
+            color: #000;
+            border-left: 1px solid #e0e0e0;
+            padding-left: 10px;
+            padding-right: 10px;
+            line-height: 26px;
+            a{
+                color: inherit;
+            }
+        }
+    }
+}
+
+.story-item-container{
+    .story-list{
+        padding: 10px 0 20px;
+        margin-bottom: 20px;
+        border-bottom: 1px dotted #a8a8a8;
+        overflow: hidden;
+        .story-image{
+            margin-bottom: 10px;
+        }
+        .date-author{
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .date{
+            color: #ec1846;
+        }
+        .date{
+            margin-right: 5px;
+        }
+        .author{
+            margin-left: 5px;
+        }
+        .story-content__title{
+            font-weight: 700;
+            margin-bottom: 17px;
+            font-size: 30px;
+            line-height: 31px;
+            margin-top: 7px;
+        }
+    }
+    .meta-articles__social{
+        margin: 20px 0;
+        li{
+            >span{
+                color: rgba(0,0,0,.5);
+            }
+            a{
+                background-color: #ccc !important;
+                opacity: 1 !important;
+            }
+        }
+        .whatsapp a:hover{
+            background-color: #128c7e !important;
+        }
+        .facebook a:hover{
+            background-color: #3b5998 !important;
+        }
+        .twitter a:hover{
+            background-color: #1da1f2 !important;
+        }
+        .linkedin a:hover{
+            background-color: #0077b5 !important;
+        }
+        .email a:hover{
+            background-color: #000 !important;
+        }
+    }
+}
+
+.article-content__content{
+    .wp-caption{
+        .size-full{
+            width: 100%;
+            object-fit: cover;
+        }
+    }
+}

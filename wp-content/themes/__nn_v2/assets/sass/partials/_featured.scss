@@ -1,0 +1,114 @@
+.medium-container{
+    .featured-item{
+        height: 259px;
+    }
+}
+.large-container{
+    .featured-item{
+        height: 518px;
+        h2{
+            font-size: 28px;
+        }
+    }
+}
+.home-feaured,
+.latest-pane{
+    .featured-item{
+        overflow: hidden;
+        &:hover .featured-item__img{
+            -webkit-transform:scale(1.125) rotate(0.02deg) !important;
+            -ms-transform:scale(1.125) rotate(0.02deg) !important;
+            -o-transform:scale(1.125) rotate(0.02deg) !important;
+            transform:scale(1.125)
+        }
+    }
+    .featured-item__img{
+        height: 100%;
+        width: 100%;
+        background-size: cover;
+        background-color: #2b2b2b;
+        background-repeat: no-repeat;
+        transform-origin: center;
+        transition: -webkit-transform 0.8s cubic-bezier(0.19, 1, 0.22, 1);
+        transition: transform 0.8s cubic-bezier(0.19, 1, 0.22, 1);
+        -webkit-transform: scale(1.025) rotate(0.02deg);
+        -ms-transform: scale(1.025) rotate(0.02deg);
+        -o-transform: scale(1.025) rotate(0.02deg);
+        transform: scale(1.025) rotate(0.02deg);
+    }
+    .featured-item__meta{
+        max-width: 80%;
+        position: absolute;
+        left: 20px;
+        bottom: 20px;
+        z-index:2;
+        // padding: 16px 20px 6px;
+    }
+    h2{
+        color: $white;
+        font-size: 20px;
+        font-weight: $font900;
+        //line-height: 1.29;
+    }
+    .meta-label{
+        color: $white;
+        background: $primary-color;
+    }
+}
+
+.home-feaured{
+    h2{
+        line-height: 1.19;
+    }
+}
+@media only screen and (max-width: 1024px) {
+    .home-feaured{
+        .grid-8,
+        .grid-4{
+            width: 100%;
+        }
+        .grid-8 .grid-4{
+            display: none;
+        }
+        .vot-day-pane{
+            margin-top: 10px;
+        }
+    }
+}
+@media only screen and (max-width: 767px) {
+    .large-container{
+        .featured-item{
+            height: 340px;
+            h2{
+                font-size: 20px;
+            }
+        }
+    }
+}
+@media only screen and (max-width: 480px) {
+    .home-feaured{
+        margin-bottom: 10px;
+        margin-top: 40px;
+        .vidoes-pane{
+            .pane-box{
+                margin-bottom: 0;
+            }
+            .pane-box__img {
+                width: 130px;
+            }
+            .pane-box__content{
+                margin-left: 125px;
+            }
+            .content-title{
+                h3{
+                    font-size: 15px;
+                }
+            }
+        } 
+    }
+    .large-container{
+        .featured-item{
+            height: 230px;
+        }
+    }
+}

@@ -1,0 +1,47 @@
+@media only screen and (max-width:1024px) {
+    .mobile-adc{
+        max-width: 320px;
+        margin: 20px auto 10px;
+        iframe{
+            max-width: 320px;
+            margin: 0 auto;
+        }
+    }
+}
+
+@media only screen and (min-width:991px) {
+    .mobile-ad{
+        display: none !important;
+    }
+}
+
+// .grid-4 .ad-container{
+//     margin-bottom: 15px;
+// }
+.twitter-tweet{
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#main-header .ad-container{
+    float: right;
+}
+
+.inner-body .ad-container{
+    background-color: #f3f4f4;
+    padding: 30px 0;
+}
+.ad-container{
+    background-color: #e3e4e4;
+    padding: 30px 0;
+}
+.nobg{
+    background-color: transparent !important;
+    padding: 0 !important;
+}
+
+.content-sticky{
+    .ad-container {
+        padding: 0;
+    }
+}

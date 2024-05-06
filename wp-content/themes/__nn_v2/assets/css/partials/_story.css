@@ -1,0 +1,85 @@
+.story-wrapper .story-title {
+  text-align: center;
+  margin: 0 auto 20px;
+  max-width: 90%; }
+  .story-wrapper .story-title h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+    line-height: 1.1; }
+  .story-wrapper .story-title p {
+    font-size: 20px; }
+  .story-wrapper .story-title .timeStamp {
+    margin-top: 15px;
+    color: #ec1846;
+    font-weight: 700;
+    font-size: 14px; }
+
+.story-content .story-list__item {
+  padding: 10px 0;
+  border-bottom: 1px dotted #e0e0e0; }
+  .story-content .story-list__item .item-time a {
+    color: #ec1846;
+    font-weight: 700;
+    font-size: 13px; }
+    .story-content .story-list__item .item-time a:before {
+      margin-right: 5px;
+      content: '';
+      width: 6px;
+      height: 6px;
+      background: #ec1846;
+      position: relative;
+      left: 0;
+      top: -1px;
+      display: inline-block;
+      border-radius: 100%; }
+  .story-content .story-list__item .item-publ {
+    font-size: 15px;
+    font-weight: 600;
+    color: #000;
+    border-left: 1px solid #e0e0e0;
+    padding-left: 10px;
+    padding-right: 10px;
+    line-height: 26px; }
+    .story-content .story-list__item .item-publ a {
+      color: inherit; }
+
+.story-item-container .story-list {
+  padding: 10px 0 20px;
+  margin-bottom: 20px;
+  border-bottom: 1px dotted #a8a8a8;
+  overflow: hidden; }
+  .story-item-container .story-list .story-image {
+    margin-bottom: 10px; }
+  .story-item-container .story-list .date-author {
+    font-weight: 700;
+    font-size: 14px; }
+  .story-item-container .story-list .date {
+    color: #ec1846; }
+  .story-item-container .story-list .date {
+    margin-right: 5px; }
+  .story-item-container .story-list .author {
+    margin-left: 5px; }
+  .story-item-container .story-list .story-content__title {
+    font-weight: 700;
+    margin-bottom: 17px;
+    font-size: 30px;
+    line-height: 31px;
+    margin-top: 7px; }
+
+.story-item-container .meta-articles__social {
+  margin: 20px 0; }
+  .story-item-container .meta-articles__social li > span {
+    color: rgba(0, 0, 0, 0.5); }
+  .story-item-container .meta-articles__social li a {
+    background-color: #ccc !important;
+    opacity: 1 !important; }
+  .story-item-container .meta-articles__social .whatsapp a:hover {
+    background-color: #128c7e !important; }
+  .story-item-container .meta-articles__social .facebook a:hover {
+    background-color: #3b5998 !important; }
+  .story-item-container .meta-articles__social .twitter a:hover {
+    background-color: #1da1f2 !important; }
+  .story-item-container .meta-articles__social .linkedin a:hover {
+    background-color: #0077b5 !important; }
+  .story-item-container .meta-articles__social .email a:hover {
+    background-color: #000 !important; }

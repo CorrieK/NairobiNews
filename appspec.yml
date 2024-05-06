@@ -1,0 +1,14 @@
+version: 0.0
+os: linux
+files:
+  - source: /
+    destination: /var/repo/nairobinews/
+permissions:
+  - object: /var/repo/nairobinews/
+    pattern: "**"
+    owner: root
+    group: taifa
+    mode: 775
+hooks:
+  BeforeInstall:
+    - location: scripts/beforeinstall.sh
