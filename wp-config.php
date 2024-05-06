@@ -2,7 +2,7 @@
 date_default_timezone_set('Africa/Nairobi');
 //error_reporting(0);
 /** @desc this loads the composer autoload file */
-require_once dirname(__DIR__) . '/taifa/vendor/autoload.php';
+require_once dirname(__DIR__) . '/nairobinews/vendor/autoload.php';
 
 /** @desc this instantiates Dotenv and passes in our path to .env */
 $dotenv = Dotenv\Dotenv::createImmutable(dirname(__DIR__));
@@ -35,8 +35,8 @@ switch($_SERVER['HTTP_HOST']) {
 
 
 	//SWITCH PRODUCTION
-		case 'nairobinews.nation.africa':
-		case 'www.nairobinews.nation.africa':
+		case 'stg-nn.nation.africa':
+		case 'cms-nn.nation.africa':
 			define('DB_NAME', $_ENV['RDS_DB_NAME']);
 			define('DB_USER', $_ENV['RDS_USERNAME']);
 			define('DB_PASSWORD', $_ENV['RDS_PASSWORD']);
