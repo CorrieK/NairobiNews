@@ -466,61 +466,10 @@ $esqwriter = esc_sql($writer);
 
                                     <?php } ?>
                                     
-                                    
-                                    <?php
-                                    //$str = file_get_contents('https://cms.kenyabuzz.com/lifestyle/wp-json/lifestyle/v1/lifestyleOnNn');
-                                    //$json = json_decode($str, true);
-
-                                    //foreach ($json as $key => $value) { ?>
-                                        <!-- <div class="pane-box">
-                                            <a href="<?php echo 'https://cms.kenyabuzz.com/lifestyle/'.$json[$key]['post_name']; ?>" target="_blank">
-                                                <div class="pane-box__img posRelative">
-                                                    <div class="pane-bg wp-post-image" data-bg="url(<?php echo $json[$key]['acf']['pictures'][0]['sizes']['medium_large']; ?>)"></div>
-                                                </div>
-                                                <div class="pane-box__content">
-                                                    <div class="content-title">
-                                                        <h3><?php echo $json[$key]['post_title']; ?></h3>
-                                                    </div>
-                                                    <div class="content-capt">
-                                                        <p><?php echo titleSummary($json[$key]['post_title']);?> </p>
-                                                    </div>
-                                                    
-                                                </div>
-                                            </a>
-                                        </div> -->
-                                    <?php //} ?>
-                                   
                                 </div>
                             </div>
                             
-                            <div id="taboola-ads" class="taboola-ad-below-article content-sticky">
-                                    <!-- start revenue script-->
-                                 <!--   <div id="taboola-below-article-thumbnails"></div>
-                                    <script type="text/javascript">
-                                        window._taboola = window._taboola || [];
-                                        _taboola.push({
-                                            mode: 'thumbnails-a',
-                                            container: 'taboola-below-article-thumbnails',
-                                            placement: 'Below Article Thumbnails',
-                                            target_type: 'mix'
-                                        });
-                                    </script> -->
-                                    <!-- end revenue script-->
-                                    <!-- start revenue script-->
-                                    <!-- <div id="taboola-below-article-thumbnails"></div>
-                                        <script type="text/javascript">
-                                        window._taboola = window._taboola || [];
-                                        _taboola.push({
-                                            mode: 'alternating-thumbnails-b',
-                                            container: 'taboola-below-article-thumbnails',
-                                            placement: 'Below Article Thumbnails',
-                                            target_type: 'mix'
-                                        });
-                                        </script> 
-                                    </div> -->
-                                    <!-- end revenue script-->
-                                
-                        </div>
+                            
                      
                         
                     </div>
