@@ -122,7 +122,7 @@
                             <div class="pane-box">
                                 
                                     <div class="pane-box__img">
-                                        <a href="<?php the_permalink(); ?>"> <?php the_post_thumbnail( 'footer-thumb',$attr ); ?></a>
+                                        <a href="<?php the_permalink(); ?>"> <?php echo get_the_post_thumbnail( $post, 'footer-thumb' ); ?>/a>
                                     </div>
                                     <div class="pane-box__content">
                                         <div class="content-title">
