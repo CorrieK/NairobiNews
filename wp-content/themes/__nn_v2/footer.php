@@ -114,27 +114,40 @@
                                     </div>
                                 </div>
                             </div>
-                            <?php $args = array('post_type' => 'post','post_status' => 'publish','posts_per_page' => 3); ?>
-                            <?php
-                            $custom_query = new WP_Query($args); //
-                            while($custom_query->have_posts()) : $custom_query->the_post();
-                            ?>
-                            <div class="pane-box">
-                                
+                            <?php 
+                            $args = array(
+                                'post_type' => 'post',
+                                'post_status' => 'publish',
+                                'posts_per_page' => 3,
+                                'no_found_rows' => false,
+                                'ignore_sticky_posts'=>true,
+                                'update_post_meta_cache'   => false, // Update post meta cache to false
+                                'update_post_term_cache'   => false  // Update post term cache to false
+                            );
+
+                            $popularPosts = new WP_Query($args);
+                            while($popularPosts->have_posts()) : 
+                                $popularPosts->the_post();
+                                $post = get_post(); // Do this to get the full post data for each post
+
+                                ?>
+
+                                <div class="pane-box">
                                     <div class="pane-box__img">
-                                        <a href="<?php the_permalink(); ?>"> <?php echo get_the_post_thumbnail( $post, 'footer-thumb' ); ?>/a>
+                                        <a href="<?php echo get_permalink($post); ?>"><?php echo get_the_post_thumbnail( $post, 'footer-thumb' ); ?></a>
                                     </div>
                                     <div class="pane-box__content">
                                         <div class="content-title">
-                                            <h3><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h3>
+                                            <h3><a href="<?php echo get_permalink($post); ?>"><?php echo get_the_title($post); ?></a></h3>
                                         </div>
                                         <div class="content-meta">
-                                            <span class="render-text"><?php the_time('F jS, Y') ?></span>
+                                            <span class="render-text"><?php echo date('F jS, Y', strtotime($post->post_date)) ?></span>
                                         </div>
                                     </div>
-                               
-                            </div>
-                            <?php endwhile; wp_reset_postdata(); ?>
+                                
+                                </div>
+
+                            <?php endwhile; wp_reset_postdata(); // Resetting postdata after custom loop ?>
 
                         </div>
                     </div>
