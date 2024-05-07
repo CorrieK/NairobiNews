@@ -38,7 +38,7 @@ get_header();
                             <div class="grid-4 cell full-cell">
                                 <?php
                                 $args = array('post_type'=>'post','posts_per_page'=>2,'order' => 'DESC', 'offset' => 1,'post__in'  => get_option( 'sticky_posts' ),
-                                    'ignore_sticky_posts' => 1);
+                                    'ignore_sticky_posts' => 1,'no_found_rows' => false);
                                 ?>
                                 <?php
                                 $custom_query = new WP_Query($args); //
@@ -72,7 +72,7 @@ get_header();
                             <div class="grid-8 cell full-cell">
                                 <?php
                                 $args = array('post_type'=>'post','posts_per_page'=>1,'order' => 'DESC','post__in'  => get_option( 'sticky_posts' ),
-                                    'ignore_sticky_posts' => 1);
+                                    'ignore_sticky_posts' => 1,'no_found_rows' => false);
                                 ?>
                                 <?php
                                 $custom_query = new WP_Query($args); //
@@ -133,7 +133,7 @@ get_header();
                                 </div>
                                 <div class="pane-box">
                                     <?php
-                                    $args = array('post_type' => 'videos','post_status' => 'publish','category_name' => 'featured-videos','posts_per_page' => 1,'orderby' => 'date','order' => 'DESC','ignore_sticky_posts'=>true);
+                                    $args = array('post_type' => 'videos','post_status' => 'publish','category_name' => 'featured-videos','posts_per_page' => 1,'orderby' => 'date','order' => 'DESC','ignore_sticky_posts'=>true,'no_found_rows' => false);
                                     ?>
                                     <?php
                                     $custom_query = new WP_Query($args); //
@@ -191,7 +191,7 @@ get_header();
                             </div>
                             <div class="row">
                             <?php
-                            $args = array('post_type' => 'post','post_status' => 'publish','category_name' => 'editors-picks','posts_per_page' => 4,'orderby' => 'date','order' => 'DESC','ignore_sticky_posts'=>true);
+                            $args = array('post_type' => 'post','post_status' => 'publish','category_name' => 'editors-picks','posts_per_page' => 4,'orderby' => 'date','order' => 'DESC','ignore_sticky_posts'=>true,'no_found_rows' => false);
                             ?>
                             <?php
                             $custom_query = new WP_Query($args); //
@@ -252,7 +252,7 @@ get_header();
                                 </div>
 
                                 <?php
-                                $args = array('post_type' => 'photos','post_status' => 'publish','posts_per_page' => 2,'orderby' => 'date','order' => 'DESC','ignore_sticky_posts'=>true);
+                                $args = array('post_type' => 'photos','post_status' => 'publish','posts_per_page' => 2,'orderby' => 'date','order' => 'DESC','ignore_sticky_posts'=>true,'no_found_rows' => false);
                                 ?>
                                 <?php
                                 $custom_query = new WP_Query($args); //
@@ -326,7 +326,7 @@ get_header();
                                 <div class="row">
 
                                     <?php
-                                    $args = array('post_type' => 'post','post_status' => 'publish','category_name' => 'hashtag','posts_per_page' => 3,'orderby' => 'date','order' => 'DESC','ignore_sticky_posts'=>true);
+                                    $args = array('post_type' => 'post','post_status' => 'publish','category_name' => 'hashtag','posts_per_page' => 3,'orderby' => 'date','order' => 'DESC','ignore_sticky_posts'=>true,'no_found_rows' => false);
                                     ?>
                                     <?php
                                     $custom_query = new WP_Query($args); //
@@ -374,7 +374,7 @@ get_header();
                             <div id="latest-pane" class="latest-pane large-container posRelative">
                                 <div class="row">
                                 <?php
-                                $args = array('post_type' => 'post','post_status' => 'publish','posts_per_page' => 1,'orderby' => 'date','order' => 'DESC','ignore_sticky_posts'=>true);
+                                $args = array('post_type' => 'post','post_status' => 'publish','posts_per_page' => 1,'orderby' => 'date','order' => 'DESC','ignore_sticky_posts'=>true,'no_found_rows' => false);
                                 ?>
                                 <?php
                                 $custom_query = new WP_Query($args); //
@@ -407,7 +407,7 @@ get_header();
                                     </div>
                                     <?php endwhile; wp_reset_postdata();?>
                                     <?php
-                                    $args = array('post_type' => 'post','post_status' => 'publish','posts_per_page' => 8,'orderby' => 'date','offset' => 1,'order' => 'DESC','ignore_sticky_posts'=>true);
+                                    $args = array('post_type' => 'post','post_status' => 'publish','posts_per_page' => 8,'orderby' => 'date','offset' => 1,'order' => 'DESC','ignore_sticky_posts'=>true,'no_found_rows' => false);
                                     ?>
                                     <?php
                                     $custom_query = new WP_Query($args); //
