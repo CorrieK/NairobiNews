@@ -162,8 +162,7 @@ $table_prefix = 'wp_jafand122_';
 define( 'WP_DEBUG', false );
 
 /* Add any custom values between this line and the "stop editing" line. */
-
-//define('WP_MEMORY_LIMIT', '512M');
+define('WP_MEMORY_LIMIT', '256M');
 
 /* That's all, stop editing! Happy publishing. */
 
