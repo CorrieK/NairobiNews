@@ -11,9 +11,9 @@
  */
 $protocol = ((!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] != 'off') || $_SERVER['SERVER_PORT'] == 443) ? "https://" : "http://";
 $url = $protocol . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI'];
-$page_name = basename($url);
-$categories = get_the_category();
-$postType = get_post_type();
+//$page_name = basename($url);
+//$categories = get_the_category();
+//$postType = get_post_type();
 //error_reporting(0);
 ?>
 <!doctype html>
