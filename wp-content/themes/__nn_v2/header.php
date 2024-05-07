@@ -550,8 +550,19 @@ $postType = get_post_type();
                                         <li id="alerts" class="alert close">
                                             <a href="#" title="Updates made in the last 20 minutes">
                                                 <span class="alert-num">
-                                                    <?php $the_alerts = new WP_Query(array('post_type' => 'post', 'date_query' => array(array('after'    => '20 minutes ago', 'inclusive' => true,),),));
-                                                    echo $count = $the_alerts->found_posts;
+                                                    <?php 
+                                                    $args = array(
+                                                        'post_type' => 'post',
+                                                        'date_query' => array(
+                                                            array(
+                                                                'after' => '20 minutes ago',
+                                                                'inclusive' => true,
+                                                            ),
+                                                        ),
+                                                        'no_found_rows' => false, /* This is important*/
+                                                    );
+                                                    $query = new WP_Query($args);
+                                                    echo $count = $query->found_posts;
                                                     ?>
                                                 </span>
                                                 <i class="fa fa-bell"></i>
@@ -567,18 +578,17 @@ $postType = get_post_type();
                                 <h3>My alerts</h3>
                             </div> -->
                                     <?php
-                                    $args = array('post_type' => 'post', 'posts_per_page' => 3, 'order' => 'DESC', 'ignore_sticky_posts' => true, 'date_query' => array(array('after'    => '20 minutes ago', 'inclusive' => true,),),);
+                                    $args = array('post_type' => 'post', 'posts_per_page' => 3, 'order' => 'DESC', 'ignore_sticky_posts' => true, 'date_query' => array(array('after'    => '20 minutes ago', 'inclusive' => true,),'no_found_rows' => false,),);
                                     ?>
                                     <?php
-                                    $custom_query = new WP_Query($args); //
-                                    while ($custom_query->have_posts()) : $custom_query->the_post();
+                                    $query = new WP_Query($args); //
+                                    while ($query->have_posts()) : $query->the_post();
                                     ?>
                                         <div class="item-list">
                                             <a href="<?php the_permalink(); ?>"><?php the_title(); ?></a>
                                             <span class="render-text">Updated <?php echo time_ago(); ?></span>
                                         </div>
                                     <?php endwhile; ?>
-
                                 </div>
                             </div>
                         </div>
