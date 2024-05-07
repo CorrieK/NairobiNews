@@ -490,7 +490,111 @@ $postType = get_post_type();
                     </div>
                 </div>
             </header>
-            
+            <nav id="main-navigation" class="main-nav clearfix" role="nav">
+                <div class="content">
+                    <div class="row">
+                        <div class="nav-left">
+                            <?php
+                            wp_nav_menu(array(
+                                'theme_location' => 'primary',
+                                'container' => 'ul',
+                                //'items_wrap' => '<ul id="%1$s" class="unstyled">%3$s</ul>',
+                                'menu_class' => 'unstyled',
+                            ));
+                            ?>
+                        </div>
+                        <div class="nav-right">
+
+                            <div id="search-show" class="right-search">
+                                <div class="right-search__icon search-close">
+                                    <span class="fa fa-search"></span>
+                                </div>
+                                <div class="search-form">
+                                    <div class="form-container">
+                                        <form action="<?php echo home_url(); ?>/results" method="get">
+                                            <input type="text" name="q" value="" class="input-text" placeholder="Type here to search..." />
+                                            <button type="submit" class="search-submit"></button>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="meta-social clearfix">
+                                <div class="social-content">
+                                    <ul class="unstyled">
+                                        <li class="facebook">
+                                            <a href="https://www.facebook.com/NationNairobi" target="_blank" title="Facebook">
+                                                <i class="fa fa-facebook"></i>
+                                                <span class="hide">Facebook</span>
+                                            </a>
+                                        </li>
+                                        <li class="twitter">
+                                            <a href="https://twitter.com/Nairobi_News" target="_blank" title="Twitter">
+                                                <i class="fa fa-twitter"></i>
+                                                <span class="hide">Twitter</span>
+                                            </a>
+                                        </li>
+
+                                        <li class="instagram">
+                                            <a href="https://www.instagram.com/nationnairobi/" target="_blank" title="Instagram">
+                                                <i class="fa fa-instagram"></i>
+                                                <span class="hide">Instagram</span>
+                                            </a>
+                                        </li>
+
+                                        <li class="tiktok">
+                                            <a href="https://www.tiktok.com/@nairobi.news" target="_blank" title="TikTok">
+                                                <i class="fa fa-tiktok"> <img src="https://nnmedia.nation.africa/assets/images/tiktok.svg" width="15px" height="15px"></i>
+                                                <span class="hide">TikTok</span>
+                                            </a>
+                                        </li>
+                                        <li id="alerts" class="alert close">
+                                            <a href="#" title="Updates made in the last 20 minutes">
+                                                <span class="alert-num">
+                                                    <?php 
+                                                    $args = array(
+                                                        'post_type' => 'post',
+                                                        'date_query' => array(
+                                                            array(
+                                                                'after' => '20 minutes ago',
+                                                                'inclusive' => true,
+                                                            ),
+                                                        ),
+                                                        'no_found_rows' => false, /* This is important*/
+                                                    );
+                                                    $query = new WP_Query($args);
+                                                    echo $count = $query->found_posts;
+                                                    ?>
+                                                </span>
+                                                <i class="fa fa-bell"></i>
+                                                <span class="hide">Alerts.</span>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div id="dropdown-latest" class="dropdown-item">
+                                <div class="dropdown-content">
+                                    <!-- <div class="dropdown-title">
+                                <h3>My alerts</h3>
+                            </div> -->
+                                    <?php
+                                    $args = array('post_type' => 'post', 'posts_per_page' => 3, 'order' => 'DESC', 'ignore_sticky_posts' => true, 'date_query' => array(array('after'    => '20 minutes ago', 'inclusive' => true,),'no_found_rows' => false,),);
+                                    ?>
+                                    <?php
+                                    $query = new WP_Query($args); //
+                                    while ($query->have_posts()) : $query->the_post();
+                                    ?>
+                                        <div class="item-list">
+                                            <a href="<?php the_permalink(); ?>"><?php the_title(); ?></a>
+                                            <span class="render-text">Updated <?php echo time_ago(); ?></span>
+                                        </div>
+                                    <?php endwhile; ?>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </nav>
         </div>
 
         <main id="main-content" role="content">
