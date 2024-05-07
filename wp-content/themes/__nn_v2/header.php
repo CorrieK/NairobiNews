@@ -427,17 +427,7 @@ $postType = get_post_type();
                                         <span class="hide">TikTok</span>
                                     </a>
                                 </li>
-                                <!-- <li id="alerts" class="alert close">
-                            <a href="javascript:void(0);" title="Updates made in the last 5 minutes">
-                                <span class="alert-num">
-                                    <?php $the_alerts = new WP_Query(array('post_type' => 'post', 'date_query' => array(array('after'    => '5 minutes ago', 'inclusive' => true,),),));
-                                    echo $count = $the_alerts->found_posts;
-                                    ?>
-                                </span>
-                                <i class="fa fa-bell"></i>
-                                <span class="hide">Alerts</span>
-                            </a>
-                        </li> -->
+                                
                             </ul>
                         </div>
                     </div>
