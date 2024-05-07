@@ -563,6 +563,7 @@ $postType = get_post_type();
                                                     );
                                                     $query = new WP_Query($args);
                                                     echo $count = $query->found_posts;
+                                                    wp_reset_postdata();
                                                     ?>
                                                 </span>
                                                 <i class="fa fa-bell"></i>
@@ -588,7 +589,7 @@ $postType = get_post_type();
                                             <a href="<?php the_permalink(); ?>"><?php the_title(); ?></a>
                                             <span class="render-text">Updated <?php echo time_ago(); ?></span>
                                         </div>
-                                    <?php endwhile; ?>
+                                    <?php endwhile; wp_reset_postdata();?>
                                 </div>
                             </div>
                         </div>

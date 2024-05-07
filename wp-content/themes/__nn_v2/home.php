@@ -101,7 +101,7 @@ get_header();
                                             </div>
                                         </a>
                                     </div>
-                                <?php endwhile; ?>
+                                <?php endwhile; wp_reset_postdata();?>
                             </div>
                         </div>
                     </div>
@@ -163,7 +163,7 @@ get_header();
                                                 <!--<span class="render-text"><?php echo time_ago(); ?></span>-->
                                             </div>
                                         </div>
-                                    <?php endwhile; ?>
+                                    <?php endwhile; wp_reset_postdata();?>
                                 </div>
                             </div>
                         <?php } ?>
@@ -216,7 +216,7 @@ get_header();
                                         </a>
                                     </div>
                                 </div>
-                            <?php endwhile; ?>
+                            <?php endwhile; wp_reset_postdata(); ?>
 
                             </div>
                         </div>
@@ -283,7 +283,7 @@ get_header();
                                         </div>
                                     </a>
                                 </div>
-                                <?php endwhile; ?>
+                                <?php endwhile; wp_reset_postdata(); ?>
 
 
                             </div>
@@ -357,7 +357,7 @@ get_header();
                                                 </div>
                                         </div>
                                     </div>
-                                    <?php endwhile; ?>
+                                    <?php endwhile; wp_reset_postdata();?>
                                 </div>
                             </div>
                         </div>
@@ -405,7 +405,7 @@ get_header();
                                            
                                         </div>
                                     </div>
-                                    <?php endwhile; ?>
+                                    <?php endwhile; wp_reset_postdata();?>
                                     <?php
                                     $args = array('post_type' => 'post','post_status' => 'publish','posts_per_page' => 8,'orderby' => 'date','offset' => 1,'order' => 'DESC','ignore_sticky_posts'=>true);
                                     ?>
@@ -450,7 +450,7 @@ get_header();
                                             </div>
                                         </div>
                                     </div>
-                                    <?php endwhile; ?>
+                                    <?php endwhile; wp_reset_postdata();?>
 
                                 </div>
                             </div>
