@@ -9,3 +9,7 @@ news-sitemap.xml
 sitemap.xml
 wp-content/uploads
 .htaccess
+
+# Composer
+vendor/
+composer.lock
